@@ -10,8 +10,6 @@
 
   [زيارة موقع المشروع](https://anaspal.github.io/StudyGuidePalestine/) · [المستودع على GitHub](https://github.com/anaspal/StudyGuidePalestine)
 </div>
-
-> **عن
 ---
 
 ## 0. ما الجديد في V.8.39.7
